@@ -2,6 +2,8 @@
 
 A Progressive Web App for structured daily prayer. It installs to a phone's home screen, works offline, stores data on the device, and can sync between devices through Supabase. I designed and built it as a personal project, testing it on an iPhone and working around the limits of iOS PWAs along the way.
 
+**Live demo:** https://kiaandoolabh.github.io/horae-prayer-app/ (installable on a phone: open it, then choose Add to Home Screen)
+
 ## Features
 
 - **Today:** an ACTS prayer flow (Adoration, Confession, Thanksgiving, Supplication), a daily theme with a scripture reference, a streak counter, and a rotating list of people to pray for.
